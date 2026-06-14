@@ -1,0 +1,8 @@
+{
+  "pack": {
+    "description": "Ore borders port of port of Aerod's to include connected and emissive textures",
+    "pack_format": 101,
+    "min_format": 79,
+    "max_format": 101
+  }
+}
